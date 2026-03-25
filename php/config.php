@@ -1,9 +1,9 @@
 <?php
 // config.php
 $host = "localhost"; // Host database
-$username = "u272899607_form_checklist"; // Username database
-$password = "Fislog@2025"; // Password database 
-$database = "u272899607_form_checklist"; // Nama database
+$username = ""; // Username database
+$password = ""; // Password database 
+$database = ""; // Nama database
 
 // Buat koneksi mysqli (mempertahankan backward compatibility)
 $conn = new mysqli($host, $username, $password, $database);
