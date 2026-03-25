@@ -3,10 +3,10 @@
 return [
     // SMTP Configuration - Niagahoster settings
     'smtp' => [
-        'host' => 'srv184.niagahoster.com',
-        'port' => 465,
-        'username' => 'no-reply@fanindonesialogistics.com',
-        'password' => 'Fislog@2025', 
+        'host' => 'srv184.niagahoster.com', // host email
+        'port' => 465, // port email
+        'username' => '', // username email
+        'password' => '', // password email
         'secure' => 'ssl', 
         'timeout' => 30,
     ],
